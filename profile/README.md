@@ -26,6 +26,8 @@ and training recipes that transfer from simulation to hardware without a researc
 | [xlerobot_rl](https://github.com/thingtank-in/xlerobot_rl) | RL training environments and sim-to-real recipe for XLeRobot: MuJoCo assets, STS3215 actuator model, task registry, ONNX export. |
 | [xlerobot_playground](https://github.com/thingtank-in/xlerobot_playground) | Experiments, task packages and hardware add-ons built on xlerobot_rl. First experiment: ping-pong balance, catch, juggle and pass. |
 | [xlerobot_architecture](https://github.com/thingtank-in/xlerobot_architecture) | How it all fits together: one Rust runtime on the robot, training on a laptop, calibration and teleop as clients. Read this first. |
+| [xlerobot_calibrate](https://github.com/thingtank-in/xlerobot_calibrate) | Check, redo by hand, or redo automatically the LeRobot calibration of the SO-101 arms, from the robot computer. Auto calibration follows a plan written by a MuJoCo twin of the robot. |
+| [xlerobot_teleops](https://github.com/thingtank-in/xlerobot_teleops) | Drive the robot from a browser: one binary on the robot serves the page and relays to the runtime socket. Three camera feeds, arms, head, base. |
 
 The split follows the one Pollen Robotics use for their robots: runtime, training, playground. Each repo README
 links the other two.
